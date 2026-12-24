@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Data+Scientist;Python+%26+SQL+Enthusiast;Exploratory+Data+Analysis;Power+BI+%26+Business+Intelligence;Learning+Machine+Learning&center=true&width=650&height=45" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Data+Analyst;Aspiring+Data+Scientist;Python+%26+SQL+Enthusiast;Exploratory+Data+Analysis;Power+BI+%26+Business+Intelligence;Learning+Machine+Learning&center=true&width=650&height=45" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -152,34 +152,6 @@ My portfolio currently focuses on practical analytics projects, exploratory anal
 
 ---
 
-## 🤝 Team & Other Development Projects
-
-### 7. 🏛️ Civix — Digital Civic Engagement & Petition Platform
-
-**Repository:** [Digital-civic-engagement-petition-platform](https://github.com/Aniket-876/Digital-civic-engagement-petition-platform-)  
-**Project Type:** Team project · Infosys 2025 Internship Program  
-**Tech Stack:** React · TypeScript · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · JWT
-
-- Collaborated on a full-stack civic engagement platform designed around petitions, public polls, voting, citizen feedback, and tracking official responses.
-- The team project includes authentication, petition management, polling, governance dashboards, reporting, role-based access, email notifications, and location-based filtering.
-- The repository credits Aniket as one of the project contributors.
-
-### 8. 🧩 Quiz Spark — Online Quiz Application
-
-**Repository:** [ONLINE-QUIZ-APPLICATION](https://github.com/Aniket-876/ONLINE-QUIZ-APPLICATION)  
-**Tech Stack:** HTML5 · CSS3 · JavaScript
-
-- Built an interactive multiple-choice quiz interface with one question displayed at a time.
-- Implemented answer validation, immediate feedback, score tracking, and a final result view.
-- Used HTML, CSS, and vanilla JavaScript for the interface and quiz logic.
-
-### 9. 🌐 Oasis Infobyte Web Development Projects
-
-- [Hotel Landing Page — OIB-SIP Level 1](https://github.com/Aniket-876/OIB-SIP_L1): Responsive hotel landing page using HTML, CSS, and JavaScript.
-- [Temperature Converter — OIB-SIP Level 2](https://github.com/Aniket-876/OIB-SIP_L2): Responsive temperature conversion app with interactive unit conversion.
-- [Calculator — OIB-SIP Level 3](https://github.com/Aniket-876/OIB-SIP_L3): Browser-based calculator supporting standard arithmetic operations.
-
----
 
 ## 🧠 Current Learning & Focus Areas
 
