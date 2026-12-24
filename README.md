@@ -92,7 +92,9 @@ The projects below link to the repositories currently visible in my GitHub accou
 
 **Focus Areas:** Business Intelligence · KPI Reporting · Profitability Analysis · Dashboard Design
 
-## 3. 🌾 [Indian Agriculture Analysis – Power BI](https://github.com/Aniket-876/Indian-Agriculture-Analysis-Power-BI)
+## 3. 🌾 Indian Agriculture Analysis – Power BI
+
+> **Private repository:** The project is in the account but is not publicly viewable to recruiters or other visitors.
 
 **Tech Stack:** Power BI | ICRISAT District-Level Data | Data Visualization
 
@@ -132,7 +134,9 @@ The projects below link to the repositories currently visible in my GitHub accou
 
 **Focus Areas:** Full-Stack Development · Civic Technology · REST APIs · MongoDB
 
-## 7. 📉 [Causal Inference & Synthetic Control Engine for Algorithmic Pricing](https://github.com/Aniket-876/Zaalima-Development-Data-Analytics-Internship-Project-1-)
+## 7. 📉 Causal Inference & Synthetic Control Engine for Algorithmic Pricing
+
+> **Private internship repository:** The project is in the account but is not publicly viewable to recruiters or other visitors.
 
 **Tech Stack:** Python | Pandas | Scikit-learn | Streamlit | Plotly | Synthetic Control | Double Machine Learning
 
@@ -142,7 +146,9 @@ The projects below link to the repositories currently visible in my GitHub accou
 
 **Focus Areas:** Causal Inference · Synthetic Control · Double Machine Learning · Pricing Analytics
 
-## 8. 🕸️ [Deep Graph Network Analytics for Syndicated Fraud Detection](https://github.com/Aniket-876/Zaalima-Development-Data-Analytics-Internship-Project-2-)
+## 8. 🕸️ Deep Graph Network Analytics for Syndicated Fraud Detection
+
+> **Private internship repository:** The project is in the account but is not publicly viewable to recruiters or other visitors.
 
 **Project Theme:** Graph Analytics | Fraud Detection | Machine Learning
 
