@@ -1,4 +1,5 @@
-# 👋 Hi, I'm Aniket Chaudhari
+<h1 align="center">👋 Hi, I'm Aniket Chaudhari</h1>
+
 
 <h3 align="center">Aspiring Data Scientist | Python | SQL | Statistics | Machine Learning | Power BI</h3>
 
