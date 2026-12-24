@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Aniket-876"><img src="https://img.shields.io/badge/GitHub-Aniket--876-181717?style=for-the-badge&logo=github"></a>
-  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
+  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
 </p>
 
 ---
