@@ -10,10 +10,10 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Data+Scientist;Python+%26+SQL+Enthusiast;Exploratory+Data+Analysis;Power+BI+%26+Business+Intelligence;Learning+Machine+Learning&center=true&width=650&height=45" alt="Typing SVG" />
 </p>
-
+<a href="https://www.linkedin.com/in/aniket-chaudhari-5a377a25a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <p align="center">
   <a href="https://github.com/Aniket-876"><img src="https://img.shields.io/badge/GitHub-Aniket--876-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -219,7 +219,7 @@ My portfolio currently focuses on practical analytics projects, exploratory anal
 
 - **GitHub:** [Aniket-876](https://github.com/Aniket-876)
 - **Email:** [aniketchaudhari6985@gmail.com](mailto:aniketchaudhari6985@gmail.com)
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:**(https://www.linkedin.com/in/aniket-chaudhari-5a377a25a/)
 
 ---
 
