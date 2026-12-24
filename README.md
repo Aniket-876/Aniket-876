@@ -1,6 +1,6 @@
-<h3 align="center">
+<h1 align="center">
  👋 Hi, I'm Aniket Chaudhari
-</h3>   
+</h1>   
 
 <h3 align="center">
   Data Analytics | Python | SQL | Power BI | FastAPI | Machine Learning
