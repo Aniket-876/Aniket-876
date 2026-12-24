@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Aniket Chaudhari
 
 <h3 align="center">
-  Data Analyst | Aspiring Data Scientist | Machine Learning Enthusiast
+  Data Analyst | Aspiring Data Scientist | Aspiring ML Engineer
 </h3>
 
 <p align="center">
