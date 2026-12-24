@@ -221,7 +221,7 @@ My portfolio currently focuses on practical analytics projects, exploratory anal
 
 - **GitHub:** [Aniket-876](https://github.com/Aniket-876)
 - **Email:** [aniketchaudhari6985@gmail.com](mailto:aniketchaudhari6985@gmail.com)
-- **LinkedIn:**https://www.linkedin.com/in/aniket-chaudhari-5a377a25a/
+- **LinkedIn:** https://www.linkedin.com/in/aniket-chaudhari-5a377a25a/
 
 ---
 
