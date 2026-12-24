@@ -167,6 +167,14 @@ My portfolio currently focuses on practical analytics projects, exploratory anal
 
 ## 📈 GitHub Statistics
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aniket-876/Aniket-876/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aniket-876/Aniket-876/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Aniket-876/Aniket-876/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ### 🐍 My Contribution Graph
 
 <picture>
