@@ -1,15 +1,16 @@
 # 👋 Hi, I'm Aniket Chaudhari
 
 <h3 align="center">
-  Aspiring Data Analyst | Python Developer | SQL | Power BI | FastAPI | Machine Learning
+  Data Analytics | Python | SQL | Power BI | FastAPI | Machine Learning
 </h3>
 
 <p align="center">
-  Passionate about transforming raw data into meaningful insights and building data-driven solutions through analytics, visualization, and Python development.
+  Computer Science graduate building practical solutions with data analytics, business intelligence, Python development, and applied machine learning.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Analytics+Enthusiast;Python+Developer;SQL+%26+Power+BI+Enthusiast;Exploring+Machine+Learning+%26+AI&center=true&width=600&height=45">
+  <a href="https://github.com/Aniket-876"><img src="https://img.shields.io/badge/GitHub-Aniket--876-181717?style=for-the-badge&logo=github"></a>
+  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
 </p>
 
 ---
@@ -17,190 +18,195 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science and Engineering.
-- 📊 Aspiring Data Analyst with hands-on project experience.
-- 🐍 Working with Python, Pandas, NumPy, and Data Visualization.
-- 🗄️ Skilled in SQL, MySQL, Joins, CTEs, and Window Functions.
-- 📈 Building interactive dashboards using Power BI, DAX, and Excel.
-- ⚙️ Developing REST APIs using Python and FastAPI.
-- 🧠 Exploring Statistics, Machine Learning, and Artificial Intelligence.
-- 🌾 Interested in AgriTech, Business Intelligence, and Data-Driven Decision Making.
-- 🚀 Career Goal: Build a career in Data Analytics / Data Science at a product-based company.
+- 📊 Interested in Data Analytics, Business Intelligence, and data-driven problem solving.
+- 🐍 Work with Python, Pandas, NumPy, and exploratory data analysis.
+- 🗄️ Build relational database analyses using MySQL and SQL.
+- 📈 Create interactive Power BI dashboards and reports.
+- ⚙️ Explore backend application development with FastAPI and REST APIs.
+- 🧠 Currently strengthening Statistics, Machine Learning, Deep Learning, and Generative AI fundamentals.
+- 🌾 Interested in applying analytics to agriculture, retail, finance, and civic technology.
 
 ---
 
-## 🚀 Technical Skills
+## 🧰 Technical Skills
 
-### 💻 Programming Languages
+### Programming & Data
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 📊 Data Analytics & Python Libraries
-
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 📈 Business Intelligence & Visualization
+### Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-Data_Modeling-F2C811?style=for-the-badge)
 
-### ⚙️ Backend Development & APIs
+### Backend & Web Development
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 🛠️ Tools & Platforms
+### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ---
 
-# 📂 Projects Portfolio
+# 📂 Projects
 
-## 1. 🏦 Retail Banking Transaction Analysis Using SQL
+The projects below link to the repositories currently visible in my GitHub account. Descriptions distinguish implemented analysis and application work from internship plans and exploratory prototypes.
 
-**Tech Stack:** MySQL | SQL | Joins | CTEs | Subqueries | Window Functions
+## 1. 🏦 [Retail Banking Transaction Analysis Using SQL](https://github.com/Aniket-876/Retail-Banking-Transaction-Analysis-Using-SQL)
 
-- Analyzed a relational banking database containing 7 tables, 500 customers, and 5,000 transactions to evaluate customer behavior and financial performance.
-- Executed 60+ analytical SQL queries using Joins, CTEs, Subqueries, Window Functions, and Aggregate Functions to extract business insights.
-- Identified customer segmentation patterns, transaction trends, and branch-level financial performance to support data-driven decision-making.
+**Tech Stack:** MySQL | SQL | Relational Database Design
 
-**Key Skills:** SQL Querying | Data Analysis | Customer Segmentation | Financial Analytics
+- Designed a relational banking database with seven related tables covering branches, customers, accounts, loans, loan payments, cards, and transactions.
+- Prepared a structured SQL analysis script with 64 numbered business questions (Q11–Q74), covering customer segmentation, account activity, transaction patterns, lending, repayments, and card engagement.
+- Applied primary and foreign keys, multi-table joins, aggregations, filtering, subqueries, date functions, and grouped analysis to investigate banking operations.
+
+**Focus Areas:** SQL Querying · Database Design · Customer Analytics · Transaction Analysis
+
+## 2. 🛍️ [Global Retail Sales & Profitability Intelligence Dashboard](https://github.com/Aniket-876/Global-Retail-Sales-Profitability-Intelligence-Dashboard)
+
+**Tech Stack:** Power BI | DAX | Power Query | Excel | Data Visualization
+
+- Built a multi-page Power BI report to explore retail sales, orders, profit, profit margin, regional performance, product performance, discounts, returns, and shipping operations.
+- Designed five report views: Executive Overview, Regional Performance, Discount & Profitability, Product & Category Intelligence, and Returns & Operations.
+- Presented business KPIs and interactive analytical views; the repository README documents the displayed filter-state metrics and includes dashboard screenshots.
+
+**Focus Areas:** Business Intelligence · KPI Reporting · Profitability Analysis · Dashboard Design
+
+## 3. 🌾 [Indian Agriculture Analysis – Power BI](https://github.com/Aniket-876/Indian-Agriculture-Analysis-Power-BI)
+
+**Tech Stack:** Power BI | ICRISAT District-Level Data | Data Visualization
+
+- Analyzed district-wise and year-wise Indian agriculture data to examine crop area, production, and yield patterns.
+- Explored major crops, state-wise performance, Kharif and Rabi season trends, and fruits and vegetables cultivation.
+- Used interactive Power BI visuals to communicate regional and seasonal differences that can inform agricultural planning and resource allocation.
+
+**Focus Areas:** Agricultural Analytics · Regional Analysis · Seasonality · Power BI
+
+## 4. 🌱 [Crop Yield Analysis – Exploratory Data Analysis](https://github.com/Aniket-876/Crop-predication-Analysis)
+
+**Tech Stack:** Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook
+
+- Performed exploratory analysis of agricultural crop-yield data containing crop, crop year, season, state, area, production, rainfall, fertilizer, pesticide, and yield features.
+- Applied data-quality steps including column standardization, missing-value treatment, duplicate removal, invalid-value checks, and IQR-based outlier capping.
+- Conducted univariate, bivariate, and multivariate analysis with visualizations and pivot tables to study crop, state, season, rainfall, input-usage, and yield patterns.
+
+**Focus Areas:** Data Cleaning · EDA · Statistical Analysis · Agricultural Data
+
+## 5. 🎬 [IMDb Movie Sales & Trends Analysis Dashboard](https://github.com/Aniket-876/Movies-Sales-Analysis-Dashboard)
+
+**Tech Stack:** Power BI | Excel | Python (Pandas) | Data Visualization
+
+- Developed a movie analytics dashboard using an IMDb movie dataset covering the 2006–2016 period.
+- Explored gross earnings, return on investment, genre performance, IMDb ratings, release-year patterns, and director-level comparisons.
+- Added report filters for genre, year, and director to support interactive exploration of movie performance trends.
+
+**Focus Areas:** Entertainment Analytics · Revenue Analysis · Trend Analysis · Power BI
+
+## 6. ⚖️ [Civix – Digital Civic Engagement & Petition Platform](https://github.com/Aniket-876/Digital-civic-engagement-petition-platform-)
+
+**Tech Stack:** React | TypeScript | Vite | Tailwind CSS | Node.js | Express.js | MongoDB | JWT
+
+- Contributed to a full-stack civic engagement platform designed to connect citizens with local governance through petitions, polls, feedback, and response tracking.
+- The project repository documents authentication with JWT and email verification, petition creation and signing, public polls, role-based access, geo-tagging, and email notifications.
+- Includes a governance dashboard and reporting features intended to help officials review civic participation and respond to community concerns.
+
+**Focus Areas:** Full-Stack Development · Civic Technology · REST APIs · MongoDB
+
+## 7. 📉 [Causal Inference & Synthetic Control Engine for Algorithmic Pricing](https://github.com/Aniket-876/Zaalima-Development-Data-Analytics-Internship-Project-1-)
+
+**Tech Stack:** Python | Pandas | Scikit-learn | Streamlit | Plotly | Synthetic Control | Double Machine Learning
+
+- Worked on an internship project exploring the analysis of dynamic-pricing interventions and their relationship with revenue, gross profit, and units sold.
+- The reviewed repository contains data preparation, exploratory analysis, Synthetic Control diagnostics, a cross-fitted DML pipeline, validation artifacts, and Streamlit dashboard components.
+- Used market-level comparisons and saved model diagnostics to examine counterfactual trajectories and treatment-effect estimates; the supplied data and estimates are explicitly labelled simulated and exploratory, not validated causal evidence.
+
+**Focus Areas:** Causal Inference · Synthetic Control · Double Machine Learning · Pricing Analytics
+
+## 8. 🕸️ [Deep Graph Network Analytics for Syndicated Fraud Detection](https://github.com/Aniket-876/Zaalima-Development-Data-Analytics-Internship-Project-2-)
+
+**Project Theme:** Graph Analytics | Fraud Detection | Machine Learning
+
+- Internship project focused on modelling relationships among accounts, users, devices, and transactions to explore coordinated fraud patterns.
+- The repository README outlines graph construction, graph metrics, community detection, graph embeddings, PageRank-based analysis, and graph-derived feature engineering.
+- The project plan proposes an XGBoost fraud-classification workflow, interactive graph visualization, and API integration; these should be treated as planned deliverables unless implemented outputs are added.
+
+**Planned Technology Areas:** Python · NetworkX · Neo4j / Amazon Neptune · Node2Vec / GraphSAGE · XGBoost · FastAPI
+
+**Focus Areas:** Graph Analytics · Network Analysis · Fraud-Risk Modelling
+
+## 9. ⚙️ [Employee & Payroll Management System – FastAPI](https://github.com/Aniket-876/Employee-Payroll-Management-System-FastAPI)
+
+**Tech Stack:** Python | FastAPI (project target) | REST API | PostgreSQL (documented target)
+
+- Maintained a project repository for an employee and payroll management application, with separate Backend and Frontend directories.
+- The project documentation describes employee and payroll workflows, CRUD API design, relational database integration, request validation, and API documentation.
+- Added setup and architecture documentation; the current dependency file still needs completion and the documented endpoints should be checked against implemented backend routes before being treated as verified functionality.
+
+**Focus Areas:** Python Backend Development · API Design · Database Integration
 
 ---
 
-## 2. 🌾 Crop Yield Analysis – Exploratory Data Analysis
+## 📚 Current Learning
 
-**Tech Stack:** Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly
-
-- Analyzed 19,939 agricultural records covering 55 crops, 30 states, and 6 farming seasons to identify crop production and yield patterns.
-- Performed data cleaning, missing-value treatment, duplicate removal, outlier detection, and statistical analysis.
-- Identified a 0.80 correlation between cultivated area and production through exploratory and correlation analysis.
-
-**Key Skills:** Data Cleaning | EDA | Statistical Analysis | Data Visualization | Agricultural Analytics
-
----
-
-## 3. 📊 Global Sales Intelligence Dashboard – Power BI
-
-**Tech Stack:** Power BI | DAX | Power Query | Excel | Data Modeling
-
-- Developed a 6-page interactive Power BI dashboard using 4 related tables and Star Schema data modeling.
-- Created 10 DAX measures and 6 KPI cards to monitor sales, profit, profit margin, return rate, orders, and business performance.
-- Implemented interactive slicers, drill-through, and conditional formatting to analyze regional profitability, product performance, discount impact, and customer returns.
-
-**Key Skills:** Business Intelligence | DAX | Data Modeling | KPI Reporting | Dashboard Development
+- Advanced SQL and relational database concepts.
+- Statistics and analytical problem solving.
+- Machine Learning algorithms and model evaluation.
+- Deep Learning fundamentals and Artificial Neural Networks.
+- Generative AI, prompt engineering, and LLM application development.
+- Backend development and API integration.
 
 ---
 
-## 4. ⚙️ Employee & Payroll Management System – FastAPI
-
-**Tech Stack:** Python | FastAPI | PostgreSQL | SQLAlchemy | Pydantic | REST API
-
-- Developed a RESTful API application using FastAPI to manage employee records and payroll-related information.
-- Implemented CRUD operations, PostgreSQL database integration using SQLAlchemy ORM, and structured request validation using Pydantic.
-- Implemented API exception handling, duplicate email validation, and interactive Swagger UI documentation.
-
-**Key Skills:** Backend Development | REST API | Database Integration | API Testing
-
----
-
-## 5. 🚗 CarDekho Used Car Market Analysis – Web Scraping & EDA
-
-**Tech Stack:** Python | BeautifulSoup | Requests | Pandas | NumPy | Matplotlib | Seaborn | Regex
-
-- Scraped used-car listings from CarDekho to collect vehicle specifications and pricing information.
-- Performed data cleaning, preprocessing, and exploratory data analysis to understand used-car market trends.
-- Analyzed pricing patterns and vehicle characteristics to uncover insights into the used-car market.
-
-**Key Skills:** Web Scraping | Data Collection | Data Cleaning | EDA | Market Analysis
-
----
-
-## 6. 🎬 Movie Sales Dashboard – Power BI
-
-**Tech Stack:** Power BI | DAX | Data Modeling | Data Visualization
-
-- Developed an interactive Power BI dashboard for movie sales analysis.
-- Applied data modeling and visualization techniques to present sales-related insights.
-- Designed interactive reports to make movie sales information easier to explore.
-
-**Key Skills:** Power BI | DAX | Business Intelligence | Dashboard Design
-
----
-
-## 📚 Currently Learning
-
-- Advanced SQL and Database Optimization.
-- Advanced Statistics for Data Analytics.
-- Machine Learning Algorithms and Model Evaluation.
-- Deep Learning Fundamentals.
-- Generative AI and Large Language Models.
-- FastAPI and Backend Development.
-- Streamlit for Data Applications.
-
----
-
-## 📈 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aniket-876&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aniket-876&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniket-876&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
 </p>
-
----
-
-## 🎯 Career Goals
-
-- Build industry-level Data Analytics and Data Science projects.
-- Strengthen Python, SQL, Statistics, and Power BI skills.
-- Develop end-to-end analytical and machine learning solutions.
-- Improve backend development and API integration skills.
-- Contribute to open-source projects.
-- Build a strong professional GitHub portfolio.
-- Secure an opportunity in a product-based technology company.
 
 ---
 
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="https://github.com/YOUR_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
+  <a href="https://github.com/Aniket-876">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
   </a>
   <a href="mailto:aniketchaudhari6985@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  💡 Turning Data into Insights | Building Solutions with Python | Learning Every Day
+  <b>Turning Data into Insights · Building Practical Solutions · Learning Continuously</b>
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+  ⭐ Thanks for visiting my profile. Feel free to explore my repositories and connect!
 </p>
