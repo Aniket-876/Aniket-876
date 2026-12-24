@@ -38,6 +38,21 @@ My goal is to build reliable analytical and machine-learning solutions that conn
 
 ---
 
+## 🚀 Project Portfolio – Quick Access
+
+| Project | Domain | Tools |
+|---|---|---|
+| [Retail Banking Transaction Analysis](https://github.com/Aniket-876/Retail-Banking-Transaction-Analysis-Using-SQL) | Banking Analytics | MySQL, SQL |
+| [Global Retail Sales & Profitability Dashboard](https://github.com/Aniket-876/Global-Retail-Sales-Profitability-Intelligence-Dashboard) | Business Intelligence | Power BI, DAX |
+| [Crop Yield Exploratory Data Analysis](https://github.com/Aniket-876/Crop-predication-Analysis) | Agriculture Analytics | Python, Pandas, Seaborn |
+| [IMDb Movie Sales Dashboard](https://github.com/Aniket-876/Movies-Sales-Analysis-Dashboard) | Entertainment Analytics | Power BI, Excel |
+| [Civix – Civic Engagement Platform](https://github.com/Aniket-876/Digital-civic-engagement-petition-platform-) | Full-Stack Application | React, Node.js, MongoDB |
+| [Employee & Payroll Management System](https://github.com/Aniket-876/Employee-Payroll-Management-System-FastAPI) | Backend Application | Python, FastAPI (documented target) |
+
+**Internship project work:** Algorithmic Pricing with Synthetic Control & DML, and Graph Analytics for Syndicated Fraud Detection. These repositories are private, so they are not publicly accessible from this profile.
+
+---
+
 ## 🧰 Technical Skills
 
 ### Programming & Data Analysis
