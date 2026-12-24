@@ -2,17 +2,16 @@
  👋 Hi, I'm Aniket Chaudhari
 </h1>   
 
-<h3 align="center">
-  Data Analytics | Python | SQL | Power BI | FastAPI | Machine Learning
-</h3>
-
 <p align="center">
-  Computer Science graduate building practical solutions with data analytics, business intelligence, Python development, and applied machine learning.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Aniket-876"><img src="https://img.shields.io/badge/GitHub-Aniket--876-181717?style=for-the-badge&logo=github"></a>
-  <a href="mailto:aniketchaudhari6985@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
+  <a href="https://github.com/Aniket-876">
+    <img src="https://img.shields.io/badge/GitHub-Aniket--876-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/aniket-chaudhari-5a377a25a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aniketchaudhari6985@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
